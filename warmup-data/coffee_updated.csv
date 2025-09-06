@@ -1,0 +1,15 @@
+Day,Coffee Type,Units Sold,price,prices,revenue,profit
+Monday,Espresso,25,500,10,250,100
+Monday,Latte,15,500,15,225,90
+Tuesday,Espresso,30,500,10,300,120
+Tuesday,Latte,20,500,15,300,120
+Wednesday,Espresso,35,500,10,350,140
+Wednesday,Latte,25,500,15,375,150
+Thursday,Espresso,40,500,10,400,160
+Thursday,Latte,30,500,15,450,180
+Friday,Espresso,45,500,10,450,180
+Friday,Latte,35,500,15,525,210
+Saturday,Espresso,45,500,10,450,180
+Saturday,Latte,35,500,15,525,210
+Sunday,Espresso,45,500,10,450,180
+Sunday,Latte,35,500,15,525,210
